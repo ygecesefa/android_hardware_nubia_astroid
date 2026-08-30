@@ -1,0 +1,22 @@
+cc_library_shared {
+    name: "libastroid_performance",
+    srcs: [
+        "ThermalHal.cpp",
+        "FanHal.cpp",
+        "DisplayHal.cpp",
+        "GameSpaceHal.cpp",
+        "SchedulerHal.cpp",
+        "AutoProfileHal.cpp",
+        "GameSpaceDaemon.cpp",
+        "GameHudHal.cpp",
+    ],
+    shared_libs: [
+        "libbase",
+        "liblog",
+        "libutils",
+    ],
+    cflags: ["-Wall"],
+    vendor: true,
+}
+"GameExperienceHal.cpp",
+"AiPerformanceHal.cpp",
