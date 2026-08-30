@@ -1,0 +1,21 @@
+cc_library_shared {
+    name: "libastroid_performance",
+    srcs: [
+        "audio/DtsHal.cpp",
+        "controller/ControllerHal.cpp",
+        "jni/AstroidAudioJNI.cpp",
+        "jni/AstroidControllerJNI.cpp",
+        "jni/AstroidFanJNI.cpp",
+        "jni/AstroidPerformanceJNI.cpp",
+        "jni/AstroidRgbJNI.cpp",
+        "performance/FanHal.cpp",
+        "performance/ThermalHal.cpp",
+        "rgb/RgbHal.cpp",
+    ],
+    shared_libs: [
+        "libbase",
+    ],
+    header_libs: [
+        "jni_headers",
+    ],
+}
